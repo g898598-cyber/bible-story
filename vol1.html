@@ -59,7 +59,7 @@
 
   <div class="card">
     <h2>🎧 오디오북 듣기</h2>
-    <audio id="player" controls preload="metadata" src="audio/vol1.mp3"></audio>
+    <audio id="player" controls preload="metadata" src="audio/vol1.mp3?v=2"></audio>
     <p class="note" style="margin:10px 0 0">약 12분 · 장면이 바뀔 때 책장 넘기는 소리가 함께 들립니다.</p>
   </div>
 
@@ -127,6 +127,9 @@ function show(idx){
   curScene=idx;
   const s=SCENES[idx];
   nowImg.src='images/'+s[3]+'.jpg';
+  const cap=document.querySelector('.caption');
+  const isCover=(s[3]==='vol1_cover');
+  cap.style.display=isCover?'none':'block';
   capTitle.textContent=s[1];
   capRef.textContent=s[2]||'빛든강 성경 이야기 1권';
   document.querySelectorAll('.scenes li').forEach((li,i)=>{
