@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>왕이신 예수 오신 밤 · 성경 이야기 1권 오디오북</title>
+<meta name="description" content="빛든강 성경 이야기 1권 『왕이신 예수 오신 밤』을 목소리로 듣는 오디오북. 책에 실린 QR로 바로 들을 수 있습니다.">
+<style>
+  :root{
+    --paper:#F6F5F1; --ink:#2B2419; --brown:#5B3E24; --gold:#B08A4A;
+    --navy:#1D3C6A; --cream:#FFF9EC; --line:#E4DFD4;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);
+    font-family:"Noto Serif KR","Apple SD Gothic Neo","Malgun Gothic",serif;
+    -webkit-text-size-adjust:100%;}
+  .wrap{max-width:640px;margin:0 auto;padding:22px 18px 56px}
+  .series{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:13px;letter-spacing:.14em;
+    color:var(--gold);text-align:center;margin:6px 0 10px}
+  h1{font-size:27px;line-height:1.35;text-align:center;margin:0 0 4px;color:var(--brown);letter-spacing:.01em}
+  .sub{text-align:center;font-size:13.5px;color:#8A7A63;margin:0 0 18px}
+  .cover{width:100%;border-radius:10px;display:block;box-shadow:0 10px 26px rgba(70,50,30,.18)}
+  .card{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:16px;margin:20px 0}
+  .card h2{font-size:15px;margin:0 0 10px;color:var(--brown);letter-spacing:.02em}
+  audio{width:100%;display:block}
+  .video{position:relative;padding-top:56.25%;border-radius:12px;overflow:hidden;background:#000}
+  .video iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+  ol.scenes{list-style:none;margin:0;padding:0}
+  ol.scenes li{border-bottom:1px dashed var(--line)}
+  ol.scenes li:last-child{border-bottom:0}
+  ol.scenes button{width:100%;display:flex;gap:10px;align-items:baseline;background:none;border:0;
+    padding:11px 4px;text-align:left;font:inherit;color:inherit;cursor:pointer}
+  ol.scenes button:active,ol.scenes button:hover{background:#FFF3D9}
+  .no{font-family:"Gowun Dodum",sans-serif;color:var(--gold);font-size:13px;min-width:2.1em}
+  .ttl{flex:1;font-size:15px;line-height:1.4}
+  .ref{display:block;font-size:12px;color:#9A8A72;margin-top:2px}
+  .tc{font-family:"Gowun Dodum",sans-serif;font-size:12px;color:var(--navy);min-width:3.4em;text-align:right}
+  .note{font-size:13px;line-height:1.75;color:#6E6152;text-align:center}
+  .foot{text-align:center;font-size:12px;color:#8A7A63;margin-top:26px;line-height:1.9}
+  .foot a{color:var(--brown);text-decoration:none}
+  .now{background:#FFF3D9 !important}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="series">빛든강 성경 이야기 · 1권</div>
+  <h1>왕이신 예수 오신 밤</h1>
+  <p class="sub">누가복음 2장이 들려주는 이야기 · 그림책 오디오북</p>
+
+  <img class="cover" src="images/vol1_cover.jpg" alt="왕이신 예수 오신 밤 표지">
+
+  <div class="card">
+    <h2>🎧 오디오북 듣기</h2>
+    <audio id="player" controls preload="metadata" src="audio/vol1.mp3"></audio>
+    <p class="note" style="margin:10px 0 0">약 12분 · 차분하고 따뜻한 목소리로 처음부터 끝까지 읽어 드립니다.</p>
+  </div>
+
+  <div class="card" id="videoCard" hidden>
+    <h2>📖 그림과 함께 보기</h2>
+    <div class="video"><iframe id="yt" src="" title="왕이신 예수 오신 밤 그림책 영상"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen></iframe></div>
+  </div>
+
+  <div class="card">
+    <h2>장면별로 듣기</h2>
+    <ol class="scenes" id="scenes"></ol>
+  </div>
+
+  <p class="note">책장을 넘기며 들으면 더 좋아요.<br>이 오디오북은 책을 사 주신 모든 분께 무료로 드립니다.</p>
+
+  <div class="foot">
+    글·그림 빛든강 · 문의 g898598@gmail.com<br>
+    <a href="./">성경 이야기 시리즈 전체 보기</a>
+  </div>
+</div>
+
+<script>
+const SCENES = [
+  [0,    "여는 이야기",                      "빛든강 성경 이야기 1권",        0,     6.8],
+  [1,    "이 책을 읽는 어린이에게",          "",                               6.8,   32.55],
+  [2,    "마리아에게 찾아온 천사",           "누가복음 1:26~38",               32.55, 122.7],
+  [3,    "요셉의 꿈",                        "마태복음 1:18~25",               122.7, 175.95],
+  [4,    "호적하라는 명령",                  "누가복음 2:1~3",                 175.95,207.25],
+  [5,    "베들레헴으로 가는 길",             "누가복음 2:4~5",                 207.25,261.6],
+  [6,    "여관에 자리가 없어서",             "누가복음 2:6~7",                 261.6, 287.25],
+  [7,    "구유에 누이신 아기",               "누가복음 2:7",                   287.25,334.05],
+  [8,    "밤을 지키던 목자들",               "누가복음 2:8",                   334.05,357.95],
+  [9,    "천사의 좋은 소식",                 "누가복음 2:9~12",                357.95,410.25],
+  [10,   "하늘 군대의 노래",                 "누가복음 2:13~14",               410.25,440.0],
+  [11,   "목자들이 달려가다",                "누가복음 2:15~16",               440.0, 466.15],
+  [12,   "구유에서 만난 구주",               "누가복음 2:16~18",               466.15,487.45],
+  [13,   "마리아의 마음",                    "누가복음 2:19~20",               487.45,528.2],
+  [14,   "성전의 시므온과 안나",             "누가복음 2:25~38",               528.2, 579.05],
+  [15,   "동방 박사와 별",                   "마태복음 2:1~12",                579.05,641.95],
+  [16,   "애굽으로 피하다",                  "마태복음 2:13~23",               641.95,668.75],
+  [17,   "나사렛에서 자라신 예수님",         "마태복음 1:21 · 누가복음 2:40",  668.75,727.25]
+];
+const player = document.getElementById('player');
+const list = document.getElementById('scenes');
+function mmss(s){const m=Math.floor(s/60),x=Math.floor(s%60);return m+":"+String(x).padStart(2,'0');}
+SCENES.forEach(([i,title,ref,start,end])=>{
+  const li=document.createElement('li');
+  const b=document.createElement('button');
+  const noText = i===0 ? '여는' : (i===1 ? '서문' : String(i-1).padStart(2,'0'));
+  b.innerHTML=`<span class="no">${noText}</span>
+    <span class="ttl">${title}<span class="ref">${ref}</span></span>
+    <span class="tc">${mmss(start)}</span>`;
+  b.onclick=()=>{
+    player.currentTime=start;
+    player.play();
+    document.querySelectorAll('.scenes button').forEach(x=>x.classList.remove('now'));
+    b.classList.add('now');
+    window.scrollTo({top:player.getBoundingClientRect().top+window.scrollY-70,behavior:'smooth'});
+  };
+  li.appendChild(b);
+  list.appendChild(li);
+});
+player.addEventListener('timeupdate',()=>{
+  const t=player.currentTime;
+  document.querySelectorAll('.scenes li').forEach((li,idx)=>{
+    const s=SCENES[idx][3],e=SCENES[idx][4];
+    li.querySelector('button').classList.toggle('now', t>=s&&t<e);
+  });
+});
+// 그림책 영상(유튜브 일부 공개) — 주소가 채워지면 카드가 나타난다
+const VIDEO_ID = "";
+if(VIDEO_ID){
+  document.getElementById('yt').src = "https://www.youtube-nocookie.com/embed/"+VIDEO_ID+"?rel=0";
+  document.getElementById('videoCard').hidden = false;
+}
+</script>
+</body>
+</html>
