@@ -56,7 +56,7 @@
     padding:10px 4px;text-align:left;font:inherit;color:inherit;cursor:pointer}
   ol.scenes button:hover{background:#FFF3D9}
   .no{font-family:"Gowun Dodum",sans-serif;color:var(--gold);font-size:12.5px;min-width:2.2em}
-  .ttl{flex:1;font-size:14.5px;line-height:1.4}
+  .ttl{flex:1;font-size:14.5px;line-height:1.4;word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
   .ref2{display:block;font-size:11.5px;color:#9A8A72;margin-top:2px}
   .tc{font-family:"Gowun Dodum",sans-serif;font-size:11.5px;color:var(--navy);min-width:3.2em;text-align:right}
   .note{font-size:12.5px;line-height:1.8;color:#6E6152;text-align:center;
@@ -64,6 +64,7 @@
   .foot{text-align:center;font-size:11.5px;color:#8A7A63;margin-top:22px;line-height:1.9;
     word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
   .foot a{color:var(--brown);text-decoration:none;white-space:nowrap}
+  .footlead{white-space:nowrap}
   .now{background:#FFF3D9 !important}
   /* 모바일 글자 배열 교정: 단어 중간이 끊기지 않고 마지막 줄에 한 단어만 떨어지지 않게 */
   .series,.caption,.ttl,.ref2,.card h2{word-break:keep-all;overflow-wrap:break-word}
@@ -104,7 +105,7 @@
 
   <div class="foot">
     글·그림 빛든강 · 문의 g898598@gmail.com<br>
-    <a href="./">성경 이야기 시리즈 전체 보기</a> ·<br class="brk"> <a href="vol3.html">3권 듣기</a> <a href="vol5.html">5권 듣기</a> <a href="vol6.html">6권 듣기</a> <a href="vol7.html">7권 듣기</a> <a href="vol8.html">8권 듣기</a>
+    <span class="footlead"><a href="./">성경 이야기 시리즈 전체 보기</a> ·</span> <a href="vol3.html">3권 듣기</a> <a href="vol5.html">5권 듣기</a> <a href="vol6.html">6권 듣기</a> <a href="vol7.html">7권 듣기</a> <a href="vol8.html">8권 듣기</a>
   </div>
 </div>
 
