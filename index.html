@@ -27,27 +27,38 @@
   :root{--paper:#F6F5F1;--ink:#2B2419;--brown:#5B3E24;--gold:#B08A4A;--cream:#FFF9EC;--line:#E4DFD4}
   *{box-sizing:border-box}
   body{margin:0;background:var(--paper);color:var(--ink);
-    font-family:"Noto Serif KR","Apple SD Gothic Neo","Malgun Gothic",serif}
+    font-family:"Noto Serif KR","Apple SD Gothic Neo","Malgun Gothic",serif;
+    -webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:break-word}
   .wrap{max-width:640px;margin:0 auto;padding:26px 18px 60px}
   .series{font-family:"Gowun Dodum",sans-serif;font-size:13px;letter-spacing:.14em;color:var(--gold);text-align:center}
   h1{font-size:25px;text-align:center;color:var(--brown);margin:8px 0 6px}
-  .lead{text-align:center;font-size:13.5px;color:#8A7A63;margin:0 0 24px;line-height:1.8}
+  .lead{text-align:center;font-size:13.5px;color:#8A7A63;margin:0 0 24px;line-height:1.8;
+    word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
   a.book{display:flex;gap:14px;align-items:center;background:var(--cream);border:1px solid var(--line);
     border-radius:14px;padding:12px;text-decoration:none;color:inherit;margin-bottom:12px}
   a.book img{width:88px;border-radius:8px;display:block;box-shadow:0 6px 16px rgba(70,50,30,.18)}
   .meta{flex:1}
   .num{font-family:"Gowun Dodum",sans-serif;font-size:12px;color:var(--gold);letter-spacing:.08em}
-  .title{font-size:17px;color:var(--brown);margin:2px 0 4px;line-height:1.4}
-  .desc{font-size:12.5px;color:#7C6E5C}
+  .title{font-size:17px;color:var(--brown);margin:2px 0 4px;line-height:1.45;
+    word-break:keep-all;overflow-wrap:break-word}
+  .desc{font-size:12.5px;color:#7C6E5C;line-height:1.6;word-break:keep-all;overflow-wrap:break-word}
   .soon{opacity:.55}
-  .foot{text-align:center;font-size:12px;color:#8A7A63;margin-top:28px;line-height:1.9}
+  .foot{text-align:center;font-size:12px;color:#8A7A63;margin-top:28px;line-height:1.9;
+    word-break:keep-all;overflow-wrap:break-word}
+  .brk{display:inline}
+  @media (max-width:520px){
+    .lead{font-size:12.5px;line-height:1.8}
+    .title{font-size:16px}
+    .desc{font-size:12px}
+  }
+  @media (min-width:521px){.brk{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <div class="series">빛든강 성경 이야기</div>
   <h1>그림책 오디오북</h1>
-  <p class="lead">책에 실린 QR을 찍으면 그 권의 이야기를<br>따뜻한 목소리로 들을 수 있습니다.</p>
+  <p class="lead">책에 실린 QR을 찍으면<br class="brk"> 그 권의 이야기를<br class="brk"> 따뜻한 목소리로 들을 수 있습니다.</p>
 
   <a class="book" href="vol1.html">
     <img src="images/vol1_cover.jpg" alt="왕이신 예수 오신 밤 표지">

@@ -31,12 +31,14 @@
   *{box-sizing:border-box}
   html,body{margin:0;padding:0;background:var(--paper);color:var(--ink);
     font-family:"Noto Serif KR","Apple SD Gothic Neo","Malgun Gothic",serif;
-    -webkit-text-size-adjust:100%;}
+    -webkit-text-size-adjust:100%;word-break:keep-all;overflow-wrap:break-word;}
   .wrap{max-width:640px;margin:0 auto;padding:20px 16px 52px}
   .series{font-family:"Gowun Dodum","Noto Sans KR",sans-serif;font-size:12.5px;letter-spacing:.14em;
     color:var(--gold);text-align:center;margin:4px 0 8px}
-  h1{font-size:25px;line-height:1.35;text-align:center;margin:0 0 4px;color:var(--brown)}
-  .sub{text-align:center;font-size:13px;color:#8A7A63;margin:0 0 14px}
+  h1{font-size:25px;line-height:1.42;text-align:center;margin:0 0 4px;color:var(--brown);
+    word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
+  .sub{text-align:center;font-size:13px;line-height:1.65;color:#8A7A63;margin:0 0 14px;
+    word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
   .stage{position:relative;border-radius:14px;overflow:hidden;background:#2A2119;
     box-shadow:0 10px 26px rgba(70,50,30,.20)}
   .stage img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover}
@@ -57,17 +59,27 @@
   .ttl{flex:1;font-size:14.5px;line-height:1.4}
   .ref2{display:block;font-size:11.5px;color:#9A8A72;margin-top:2px}
   .tc{font-family:"Gowun Dodum",sans-serif;font-size:11.5px;color:var(--navy);min-width:3.2em;text-align:right}
-  .note{font-size:12.5px;line-height:1.8;color:#6E6152;text-align:center}
+  .note{font-size:12.5px;line-height:1.8;color:#6E6152;text-align:center;
+    word-break:keep-all;overflow-wrap:break-word;text-wrap:balance}
   .foot{text-align:center;font-size:11.5px;color:#8A7A63;margin-top:22px;line-height:1.9}
   .foot a{color:var(--brown);text-decoration:none}
   .now{background:#FFF3D9 !important}
+  /* 모바일 글자 배열 교정: 단어 중간이 끊기지 않고 마지막 줄에 한 단어만 떨어지지 않게 */
+  .series,.caption,.ttl,.ref2,.card h2,.foot{word-break:keep-all;overflow-wrap:break-word}
+  .brk{display:inline}
+  @media (max-width:520px){
+    h1{font-size:22px;line-height:1.42}
+    .sub{font-size:12.5px;line-height:1.7}
+    .caption{font-size:13px;line-height:1.45}
+  }
+  @media (min-width:521px){.brk{display:none}}
 </style>
 </head>
 <body>
 <div class="wrap">
 
   <div class="series">빛든강 성경 이야기 · 4권</div>
-  <h1>내 그물이 찢어지려고 해!</h1>
+  <h1>내 그물이<br class="brk"> 찢어지려고 해!</h1>
   <p class="sub">누가복음 5장 1~11절이 들려주는 이야기 · 그림과 목소리로 듣기</p>
 
   <div class="stage">
