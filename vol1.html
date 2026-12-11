@@ -71,7 +71,7 @@
   <p class="sub">누가복음 2장이 들려주는 이야기 · 그림과 목소리로 듣기</p>
 
   <div class="stage">
-    <img id="now" src="images/vol1_cover.jpg?v=3" alt="왕이신 예수 오신 밤">
+    <img id="now" src="images/vol1_cover.jpg?v=9" alt="왕이신 예수 오신 밤">
     <div class="caption"><span id="capTitle">여는 이야기</span><span class="ref" id="capRef">빛든강 성경 이야기 1권</span></div>
   </div>
 
@@ -144,7 +144,7 @@ function show(idx){
   if(idx===curScene) return;
   curScene=idx;
   const s=SCENES[idx];
-  nowImg.src='images/'+s[3]+'.jpg?v=3';
+  nowImg.src='images/'+s[3]+'.jpg?v=9';
   const cap=document.querySelector('.caption');
   const isCover=(s[3]==='vol1_cover');
   cap.style.display=isCover?'none':'block';
