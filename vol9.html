@@ -87,13 +87,13 @@
   <p class="sub">마태복음 16장 13~17절 · 17장 1~8절이 들려주는 이야기 · 그림과 목소리로 듣기</p>
 
   <div class="stage">
-    <img id="now" src="images/vol9_cover.jpg?v=8" alt="눈이 부시도록 빛난 예수님!">
+    <img id="now" src="images/vol9_cover.jpg?v=9" alt="눈이 부시도록 빛난 예수님!">
     <div class="caption"><span id="capTitle">여는 이야기</span><span class="ref" id="capRef">빛든강 성경 이야기 9권</span></div>
   </div>
 
   <div class="card">
     <h2>🎧 오디오북 듣기</h2>
-    <audio id="player" controls preload="metadata" src="audio/vol9.mp3?v=8"></audio>
+    <audio id="player" controls preload="metadata" src="audio/vol9.mp3?v=9"></audio>
     <p class="note" style="margin:10px 0 0">약 5분 11초 · 문장 사이에 여유를 둔 내레이션과 등장인물 목소리 역할 낭독</p>
   </div>
 
@@ -149,7 +149,7 @@ function show(idx){
   if(idx===curScene) return;
   curScene=idx;
   const s=SCENES[idx];
-  nowImg.src='images/'+s[3]+'.jpg?v=8';
+  nowImg.src='images/'+s[3]+'.jpg?v=9';
   const cap=document.querySelector('.caption');
   const isCover=(s[3]==='vol9_cover');
   cap.style.display=isCover?'none':'block';
