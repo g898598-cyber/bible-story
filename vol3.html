@@ -87,7 +87,7 @@
   <p class="sub">요한복음 2장 1~11절이 들려주는 이야기 · 그림과 목소리로 듣기</p>
 
   <div class="stage">
-    <img id="now" src="images/vol3_cover.jpg?v=1" alt="가나 혼인 잔치에 오세요!">
+    <img id="now" src="images/vol3_cover.jpg?v=2" alt="가나 혼인 잔치에 오세요!">
     <div class="caption"><span id="capTitle">여는 이야기</span><span class="ref" id="capRef">빛든강 성경 이야기 3권</span></div>
   </div>
 
@@ -149,7 +149,7 @@ function show(idx){
   if(idx===curScene) return;
   curScene=idx;
   const s=SCENES[idx];
-  nowImg.src='images/'+s[3]+'.jpg?v=1';
+  nowImg.src='images/'+s[3]+'.jpg?v=2';
   const cap=document.querySelector('.caption');
   const isCover=(s[3]==='vol3_cover');
   cap.style.display=isCover?'none':'block';
