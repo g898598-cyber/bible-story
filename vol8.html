@@ -48,6 +48,7 @@
   .caption .ref{display:block;font-size:11.5px;opacity:.8;margin-top:2px}
   .card{background:var(--cream);border:1px solid var(--line);border-radius:14px;padding:14px;margin:16px 0}
   .card h2{font-size:14.5px;margin:0 0 8px;color:var(--brown)}
+  .card img.p2{display:block;width:100%;border-radius:10px;aspect-ratio:1/1;object-fit:cover;background:#EFE8D9}
   audio{width:100%;display:block}
   ol.scenes{list-style:none;margin:0;padding:0}
   ol.scenes li{border-bottom:1px dashed var(--line)}
@@ -87,7 +88,7 @@
   <p class="sub">누가복음 15장 · 10장 25~37절이 들려주는 이야기 · 그림과 목소리로 듣기</p>
 
   <div class="stage">
-    <img id="now" src="images/vol8_cover.jpg?v=5" alt="잃은 양을 찾으신 목자">
+    <img id="now" src="images/vol8_cover.jpg?v=6" alt="잃은 양을 찾으신 목자">
     <div class="caption"><span id="capTitle">여는 이야기</span><span class="ref" id="capRef">빛든강 성경 이야기 8권</span></div>
   </div>
 
@@ -95,6 +96,12 @@
     <h2>🎧 오디오북 듣기</h2>
     <audio id="player" controls preload="metadata" src="audio/vol8.mp3?v=6"></audio>
     <p class="note" style="margin:10px 0 0">약 5분 45초 · 문장 사이에 여유를 둔 내레이션과 등장인물 목소리 역할 낭독</p>
+  </div>
+
+  <div class="card">
+    <h2>🖼️ 책 2쪽 · 이 책의 핵심 장면</h2>
+    <img class="p2" src="images/vol8_p2.jpg?v=1" alt="잃은 양을 찾아 이웃과 함께 기뻐하시는 목자" loading="lazy">
+    <p class="note" style="margin:8px 0 0">책 2쪽에 실린 그림이에요. 낭독이 없는 쪽이라, 들으실 때는 위 장면 그림이 목소리에 맞춰 바뀝니다.</p>
   </div>
 
   <div class="card">
@@ -149,7 +156,7 @@ function show(idx){
   if(idx===curScene) return;
   curScene=idx;
   const s=SCENES[idx];
-  nowImg.src='images/'+s[3]+'.jpg?v=5';
+  nowImg.src='images/'+s[3]+'.jpg?v=6';
   const cap=document.querySelector('.caption');
   const isCover=(s[3]==='vol8_cover');
   cap.style.display=isCover?'none':'block';
